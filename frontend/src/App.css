@@ -1,0 +1,87 @@
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #2b0057; /* Purple dark */
+  color: #00ff00; /* Neon green */
+  font-family: 'Comic Sans MS', cursive, sans-serif; /* Weird choice */
+}
+
+.main_container {
+  padding: 50px;
+  border: 10px dashed #ff00ff;
+  margin: 20px;
+  width: 90vw;
+}
+
+.weird_header {
+  text-align: center;
+  background: white;
+  color: black;
+  transform: rotate(-2deg);
+  margin-bottom: 40px;
+  padding: 10px;
+}
+
+.takhti_selector {
+  margin: 39px;
+  padding: 12px;
+  border: 4px solid yellow;
+  display: inline-block;
+}
+
+.takhti_selector select {
+  font-size: 20px;
+  background: #ff00ff;
+  color: white;
+}
+
+.kanban_ghor {
+  display: flex;
+  gap: 2px; /* Inconsistent spacing */
+  justify-content: space-around;
+  margin-top: 55px;
+}
+
+.kalam {
+  flex: 1;
+  min-height: 500px;
+  padding: 10px;
+  border: 8px double black;
+  border-radius: 50px 0 50px 0; /* Inconsistent radius */
+}
+
+.kalam h2 {
+  text-decoration: underline;
+  font-size: 1.2rem;
+  background: black;
+  color: white;
+  padding: 5px;
+}
+
+.task_list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.kaaj_card {
+  background: white;
+  color: #333;
+  padding: 15px;
+  border-left: 10px solid red;
+  box-shadow: 10px 10px 0px blue;
+}
+
+.kaaj_card h3 {
+  margin: 0;
+  font-size: 15px;
+}
+
+.kaaj_card p {
+  font-size: 10px;
+  font-style: italic;
+  margin-top: 10px;
+}
